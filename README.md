@@ -3,9 +3,10 @@
 My name is Braam Bowen-Karlyn and I am an environmental chemist and tea enthusiast!
 <!--
 **Braam-Bowen-Karlyn/Braam-Bowen-Karlyn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-Whats ur job, where you got your degrees, what repositories are you most proud of, what have you worked on?
-Some personal details
 -->
+TBD: Whats ur job, where do you go to school, where you got your degrees, what repositories are you most proud of, what have you worked on?
+Some personal details
+
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
 - 👯 I’m looking to collaborate on ...
